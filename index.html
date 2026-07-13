@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMR Wira SMKN 1 Sagaranten</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <i class="fas fa-heart-pulse"></i>
+            </div>
+            <div class="loading-text">PMR Wira SMKN 1 Sagaranten</div>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Side Logos -->
+    <div class="side-logos">
+        <img src="logo sisi kanan-kiri.jpg" alt="Logo Sisi" class="side-logo left">
+        <img src="logo sisi kanan-kiri.jpg" alt="Logo Sisi" class="side-logo right">
+    </div>
+
+    <!-- Scroll Buttons -->
+    <button class="scroll-btn top-btn" onclick="scrollToTop()" id="topBtn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <button class="scroll-btn bottom-btn" onclick="scrollToBottom()" id="bottomBtn">
+        <i class="fas fa-arrow-down"></i>
+    </button>
+
+    <!-- Burger Menu -->
+    <div class="burger-menu" id="burgerMenu">
+        <div class="burger-icon" onclick="toggleBurger()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="burger-content" id="burgerContent">
+            <a href="#" onclick="navigateTo('home')"><i class="fas fa-home"></i> Home</a>
+            <a href="#" onclick="navigateTo('profil')"><i class="fas fa-user"></i> Profil</a>
+            <a href="#" onclick="navigateTo('struktur')"><i class="fas fa-sitemap"></i> Struktur Organisasi</a>
+            <a href="#" onclick="navigateTo('materi')"><i class="fas fa-images"></i> Album</a>
+            <a href="#" onclick="navigateTo('latihan')"><i class="fas fa-id-card"></i> Biodata Pengurus</a>
+            <a href="#" onclick="navigateTo('pendaftaran')"><i class="fas fa-user-plus"></i> Pendaftaran Anggota Baru</a>
+            <a href="#" onclick="navigateTo('kontak')"><i class="fas fa-envelope"></i> Kontak</a>
+        </div>
+    </div>
+
+<!-- Home Page -->
+    <div class="page active" id="home">
+<div class="hero-section">
+            <div class="overlay"></div>
+            <div class="header">
+                <div class="hero-logo">
+                    <i class="fas fa-heart-pulse"></i>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line main-title">PMR Wira Steksa</span>
+                    <span class="title-line school-name">SMK Negeri 1 Sagaranten</span>
+                    <span class="title-line welcome-subtitle">Selamat Datang</span>
+                </h1>
+            </div>
+        </div>
+        
+        <div class="marquee-section">
+            <div class="marquee-container">
+                <div class="marquee-text">Selamat Datang di PMR Wira SMKN 1 Sagaranten - Organisasi Palang Merah Remaja yang berkomitmen untuk mengembangkan jiwa sosial dan kemampuan pertolongan pertama</div>
+            </div>
+        </div>
+
+        <div class="quote-section">
+            <div class="quote-card">
+                <p class="quote-text-main">
+                    <span class="quote-line highlight">Satu Hati</span>
+                    <span class="quote-line highlight">Satu Jiwa</span>
+                    <span class="quote-line">Rumah Kita</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="menu-container">
+            <button class="menu-card" onclick="navigateTo('profil')">
+                <i class="fas fa-user menu-icon"></i>
+                <span>Profil</span>
+            </button>
+            <button class="menu-card" onclick="navigateTo('struktur')">
+                <i class="fas fa-sitemap menu-icon"></i>
+                <span>Struktur Organisasi</span>
+            </button>
+            <button class="menu-card" onclick="navigateTo('materi')">
+                <i class="fas fa-images menu-icon"></i>
+                <span>Album</span>
+            </button>
+            <button class="menu-card" onclick="navigateTo('latihan')">
+                <i class="fas fa-id-card menu-icon"></i>
+                <span>Biodata Pengurus</span>
+            </button>
+            <button class="menu-card" onclick="navigateTo('pendaftaran')">
+                <i class="fas fa-user-plus menu-icon"></i>
+                <span>Pendaftaran Anggota Baru</span>
+            </button>
+            <button class="menu-card" onclick="navigateTo('kontak')">
+                <i class="fas fa-envelope menu-icon"></i>
+                <span>Kontak</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Profil Page -->
+    <div class="page" id="profil">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Profil PMR Wira</h2>
+        </div>
+        <div class="content">
+            <div class="card">
+                <h3>Visi</h3>
+                <p>Membangun karakter generasi PMR Wira SMK Negeri 1 Sagaranten dengan menerapkan 7 prinsip Palang Merah Remaja dan bulan sabit merah Internasional.</p>
+            </div>
+            <div class="card">
+                <h3>Misi</h3>
+                <ul>
+                    <li>Membangun relawan muda yang berakhlak, berkepribadian, beradab dan berkualitas.</li>
+                    <li>Menjadi relawan muda yang berjiwa sosial.</li>
+                    <li>Menciptakan kegiatan keorganisasian / extra yang representatif, educative, dan multisystem.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Sejarah PMR Wira</h3>
+                <p>Palang Merah Remaja (PMR) adalah wadah pembinaan generasi muda yang dibentuk oleh Palang Merah Indonesia (PMI) untuk menanamkan nilai-nilai kemanusiaan, kepemimpinan, kesukarelawanan, serta keterampilan pertolongan pertama. PMR memiliki tiga jenjang, yaitu PMR Mula (SD/sederajat), PMR Madya (SMP/sederajat), dan PMR Wira (SMA/SMK/sederajat).</p>
+                <p>Cikal bakal PMR di Indonesia dimulai pada 1 Maret 1950, ketika PMI membentuk organisasi Palang Merah Remaja sebagai upaya melibatkan generasi muda dalam kegiatan kemanusiaan. Sejak saat itu, PMR terus berkembang di berbagai sekolah di Indonesia dan menjadi salah satu organisasi kepemudaan yang berperan aktif dalam pendidikan karakter, kesehatan, kesiapsiagaan bencana, serta pelayanan kemanusiaan.</p>
+                <p>Palang Merah Indonesia (PMI) sendiri didirikan pada 17 September 1945 atas amanat Presiden Ir. Soekarno, dengan pelopor pendiri Drs. Mohammad Hatta dan Dr. Buntaran Martoatmodjo. Sejak berdiri, PMI menjadi organisasi kemanusiaan nasional yang berlandaskan pada Tujuh Prinsip Dasar Gerakan Palang Merah dan Bulan Sabit Merah Internasional, yaitu Kemanusiaan, Kesamaan, Kenetralan, Kemandirian, Kesukarelaan, Kesatuan, dan Kesemestaan.</p>
+                <p>Gerakan Palang Merah Internasional berawal dari gagasan Jean Henri Dunant (Henry Dunant), yang dikenal sebagai Bapak Palang Merah Dunia. Beliau lahir di Jenewa, Swiss, pada 8 Mei 1828. Setelah menyaksikan penderitaan ribuan korban dalam Pertempuran Solferino tahun 1859, Henry Dunant mengusulkan pembentukan organisasi kemanusiaan yang memberikan pertolongan tanpa membedakan suku, agama, maupun kebangsaan. Gagasan tersebut melahirkan Komite Internasional Palang Merah (ICRC) pada tahun 1863, serta menjadi dasar lahirnya Konvensi Jenewa pada tahun 1864.</p>
+                <p>Henry Dunant merupakan putra dari Jean-Jacques Dunant dan Anne-Antoinette Colladon, yang keduanya aktif dalam kegiatan sosial. Beliau tidak pernah menikah dan tidak memiliki istri maupun anak, karena mengabdikan sebagian besar hidupnya untuk perjuangan kemanusiaan. Atas dedikasinya, pada tahun 1901 Henry Dunant dianugerahi Hadiah Nobel Perdamaian pertama dalam sejarah.</p>
+                <p>Hingga saat ini, PMR Wira menjadi wadah bagi para pelajar SMA/SMK untuk mengembangkan jiwa kepemimpinan, kepedulian sosial, keterampilan pertolongan pertama, serta semangat kemanusiaan yang berlandaskan pada prinsip-prinsip Palang Merah. Dengan semangat "Setetes Darah, Sejuta Harapan", anggota PMR Wira diharapkan mampu menjadi relawan muda yang siap membantu sesama kapan pun dan di mana pun dibutuhkan</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Struktur Organisasi Page -->
+    <div class="page" id="struktur">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Struktur Organisasi</h2>
+        </div>
+        <div class="content">
+            <div class="card member-card">
+                <img src="Pembina (2).jpg" alt="Rian Najwa" class="member-photo">
+                <h3>Pembina</h3>
+                <p><strong>Rian Najwa</strong><br>
+                <i class="fas fa-phone"></i> +62 857-5959-5733</p>
+            </div>
+            <div class="card member-card">
+                <img src="Ketua (3).jpg" alt="Riyan Maulana" class="member-photo">
+                <h3>Ketua</h3>
+                <p><strong>Riyan Maulana</strong><br>
+                Kelas XII<br>
+                <i class="fas fa-phone"></i> +62 838-0814-6592</p>
+            </div>
+            <div class="card member-card">
+                <img src="wakilketua.jpg" alt="Siti Hujaemah" class="member-photo">
+                <h3>Wakil Ketua</h3>
+                <p><strong>Siti Hujaemah</strong><br>
+                Kelas XII<br>
+                <i class="fas fa-phone"></i> +62 856-0313-9890</p>
+            </div>
+            <div class="card member-card">
+                <img src="sekretaris1 (2).jpg" alt="Muhamad Samsul" class="member-photo">
+                <h3>Sekretaris 1</h3>
+                <p><strong>Muhamad Samsul Arifin Ilham</strong><br>
+                <i class="fas fa-phone"></i> 085811892458</p>
+            </div>
+            <div class="card member-card">
+                <img src="sekretaris2.jpg" alt="Anisa Fitria" class="member-photo">
+                <h3>Sekretaris 2</h3>
+                <p><strong>Anisa Fitria Atmaja</strong><br>
+                <i class="fas fa-phone"></i> +62 856-0316-6975</p>
+            </div>
+            <div class="card member-card">
+                <img src="Bendahara1.jpg" alt="Salhan" class="member-photo">
+                <h3>Bendahara 1</h3>
+                <p><strong>Salhan Al-fariz</strong><br>
+                <i class="fas fa-phone"></i> +62 857-9387-0986</p>
+            </div>
+            <div class="card member-card">
+                <img src="Bendahara2 (2).jpg" alt="Rinda" class="member-photo">
+                <h3>Bendahara 2</h3>
+                <p><strong>Rinda</strong><br>
+                <i class="fas fa-phone"></i> +62 857-2315-9862</p>
+            </div>
+            <div class="card">
+                <h3>Divisi Umum</h3>
+                <p>Dewi Nurhaeni, Rahma aulia, Feby Yasmin Nurlaela</p>
+            </div>
+            <div class="card">
+                <h3>Divisi UKS</h3>
+                <p>Bella, Astri Aprilia</p>
+            </div>
+            <div class="card">
+                <h3>Divisi Peralatan</h3>
+                <p>Muhamad Ramji Ilyas, Nuraeni, Putri Laura</p>
+            </div>
+            <div class="card">
+                <h3>Divisi Lapangan</h3>
+                <p>Dinda Oktavia, Ridho Agustian</p>
+            </div>
+            <div class="card">
+                <h3>Divisi Dokumentasi</h3>
+                <p>Rika Giska, Kamaludin, Alif Ahsan</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Album Page -->
+    <div class="page" id="materi">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Album PMR</h2>
+        </div>
+        <div class="content">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="album1.jpg" alt="Album 1" class="gallery-photo" onclick="openLightbox('album1.jpg', 'Album 1')">
+                    <p>Album 1</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="album2.jpg" alt="Album 2" class="gallery-photo" onclick="openLightbox('album2.jpg', 'Album 2')">
+                    <p>Album 2</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="album3.jpg" alt="Album 3" class="gallery-photo" onclick="openLightbox('album3.jpg', 'Album 3')">
+                    <p>Album 3</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="album4.jpg" alt="Album 4" class="gallery-photo" onclick="openLightbox('album4.jpg', 'Album 4')">
+                    <p>Album 4</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="album5.jpg" alt="Album 5" class="gallery-photo" onclick="openLightbox('album5.jpg', 'Album 5')">
+                    <p>Album 5</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="album6.jpg" alt="Album 6" class="gallery-photo" onclick="openLightbox('album6.jpg', 'Album 6')">
+                    <p>Album 6</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <button class="lightbox-nav prev" onclick="prevLightbox()"><i class="fas fa-chevron-left"></i></button>
+        <img class="lightbox-content" id="lightbox-img">
+        <button class="lightbox-nav next" onclick="nextLightbox()"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Biodata Pengurus Page -->
+    <div class="page" id="latihan">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Biodata Pengurus Periode 2025/2026</h2>
+        </div>
+        <div class="content">
+            <div class="carousel-container">
+                <div class="carousel-wrapper" id="carouselWrapper">
+                    <div class="carousel-slide active">
+                        <div class="member-card-carousel">
+                            <img src="Pembina (2).jpg" alt="Rian Najwa" class="member-photo-carousel">
+                            <h3>Pembina</h3>
+                            <p class="member-name">Rian Najwa</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-5959-5733</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="Ketua (3).jpg" alt="Riyan Maulana" class="member-photo-carousel">
+                            <h3>Ketua</h3>
+                            <p class="member-name">Riyan Maulana</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Jl. Kiara Payung, Kp. Cigotong, Desa Cidadap, Kecamatan Cidadap</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 838-0814-6592</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 21 Oktober 2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="wakilketua.jpg" alt="Siti Hujaemah" class="member-photo-carousel">
+                            <h3>Wakil Ketua</h3>
+                            <p class="member-name">Siti Hujaemah</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Kp. Bojong sirna RT/RW 001/004 Desa mekartani Kecamatan Cidadap Kabupaten sukabumi</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 856-0313-9890</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 26-02-2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="sekretaris1 (2).jpg" alt="Muhamad Samsul" class="member-photo-carousel">
+                            <h3>Sekretaris 1</h3>
+                            <p class="member-name">Muhamad Samsul Arifin Ilham</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Jl. Kampung Jamatan Tilu Rt10/02, Desa Hegarmanah, Kec. Sagaranten, Kabupaten Sukabumi, Jawa Barat</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> 085811892458</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 21 Oktober 2008</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="sekretaris2.jpg" alt="Anisa Fitria" class="member-photo-carousel">
+                            <h3>Sekretaris 2</h3>
+                            <p class="member-name">Anisa Fitria Atmaja</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Desa Cibitung, Kecamatan Sagaranten, Kabupaten Sukabumi</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 856-0316-6975</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 25 Desember 2008</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="Bendahara1.jpg" alt="Salhan" class="member-photo-carousel">
+                            <h3>Bendahara 1</h3>
+                            <p class="member-name">Salhan Al-fariz</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-9387-0986</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="Bendahara2 (2).jpg" alt="Rinda" class="member-photo-carousel">
+                            <h3>Bendahara 2</h3>
+                            <p class="member-name">Rinda</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp. ciburuy, desa bangbayang, kecamatan tegalbuleud, kabupaten sukabumi, provinsi jawa barat</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-2315-9862</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 18 mei 2008</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Umum</h3>
+                            <p class="member-name">Dewi Nurhaeni</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp pasir gudang rt 005 rw 001 desa gunung bentang kec Sagaranten</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-5984-5932</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> 09-september-2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Umum</h3>
+                            <p class="member-name">Rahma</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-9703-0747</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Umum</h3>
+                            <p class="member-name">Feby Yasmin Nurlaela</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Kp. Karongkeng, Desa margaluyu kec sagaranten kabupaten Sukabumi</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 852-8387-6977</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 05 02 2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="putri.jpg" alt="Putri Laura" class="member-photo-carousel">
+                            <h3>Divisi Peralatan</h3>
+                            <p class="member-name">Putri Laura</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp.cibeber desa cikarang kec. cidolog kab. sukabumi provinsi: jawa barat</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 815-6357-8076</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi 18 desember 2007</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi UKS</h3>
+                            <p class="member-name">Bella</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 858-6397-7127</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi UKS</h3>
+                            <p class="member-name">Astri</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 857-9850-8520</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Peralatan</h3>
+                            <p class="member-name">Ramji</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 858-6477-6124</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="nuraeni.jpg" alt="Nuraeni" class="member-photo-carousel">
+                            <h3>Divisi Peralatan</h3>
+                            <p class="member-name">Nuraeni</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> Kp.margajaya RT/RW 002/001 Desa:Margaluyu Kecamatan:sagaranten Kabupaten:Sukabumi</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 858-4654-1997</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi 19 des 2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Lapangan</h3>
+                            <p class="member-name">Dinda</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp baros peuntas, RT 5/RW 5, pasanggrahan, sagaranten</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 838-0585-3532</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 05-10-2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="ridho.jpg" alt="Ridho" class="member-photo-carousel">
+                            <h3>Divisi Lapangan</h3>
+                            <p class="member-name">Ridho</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp.cirangkong RT.28/10 Desa purabaya kecamatan purabaya kabupaten sukabumi provinsi jawabarat</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 858-6091-8213</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> 1 Agustus 2009</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Dokumentasi</h3>
+                            <p class="member-name">Rika</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 831-6353-3411</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <img src="kamal.jpg" alt="Kamaludin" class="member-photo-carousel">
+                            <h3>Divisi Dokumentasi</h3>
+                            <p class="member-name">Kamaludin</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> kp.cipeutey Rt 4 Rw 3 desa cibaregbeg kec sagaranten kab sukabumi</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 856-9268-3495</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> Sukabumi, 06-11-2008</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="member-card-carousel">
+                            <div class="member-photo-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3>Divisi Dokumentasi</h3>
+                            <p class="member-name">Alif</p>
+                            <p class="member-info"><i class="fas fa-map-marker-alt"></i> -</p>
+                            <p class="member-info"><i class="fas fa-phone"></i> +62 858-9992-0250</p>
+                            <p class="member-info"><i class="fas fa-calendar"></i> -</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev-btn" onclick="moveSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn" onclick="moveSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators" id="carouselIndicators">
+                    <span class="indicator active" onclick="goToSlide(0)"></span>
+                    <span class="indicator" onclick="goToSlide(1)"></span>
+                    <span class="indicator" onclick="goToSlide(2)"></span>
+                    <span class="indicator" onclick="goToSlide(3)"></span>
+                    <span class="indicator" onclick="goToSlide(4)"></span>
+                    <span class="indicator" onclick="goToSlide(5)"></span>
+                    <span class="indicator" onclick="goToSlide(6)"></span>
+                    <span class="indicator" onclick="goToSlide(7)"></span>
+                    <span class="indicator" onclick="goToSlide(8)"></span>
+                    <span class="indicator" onclick="goToSlide(9)"></span>
+                    <span class="indicator" onclick="goToSlide(10)"></span>
+                    <span class="indicator" onclick="goToSlide(11)"></span>
+                    <span class="indicator" onclick="goToSlide(12)"></span>
+                    <span class="indicator" onclick="goToSlide(13)"></span>
+                    <span class="indicator" onclick="goToSlide(14)"></span>
+                    <span class="indicator" onclick="goToSlide(15)"></span>
+                    <span class="indicator" onclick="goToSlide(16)"></span>
+                    <span class="indicator" onclick="goToSlide(17)"></span>
+                    <span class="indicator" onclick="goToSlide(18)"></span>
+                    <span class="indicator" onclick="goToSlide(19)"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pendaftaran Page -->
+    <div class="page" id="pendaftaran">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Pendaftaran Anggota Baru</h2>
+        </div>
+        <div class="content">
+            <div class="card">
+                <h3>Syarat Pendaftaran</h3>
+                <ul>
+                    <li>Siswa kelas 10 SMKN 1 Sagaranten</li>
+                    <li>Bersedia mengikuti latihan rutin</li>
+                    <li>Menghormati guru pembina dan senior</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Kontak Pendaftaran</h3>
+                <p><strong>Ketua:</strong> Riyan Maulana (+62 838-0814-6592)</p>
+                <p><strong>Sekretaris:</strong> Muhamad Samsul Arifin Ilham (085811892458)</p>
+                <p><strong>Link Grup WhatsApp:</strong></p>
+                <a href="https://chat.whatsapp.com/GvF7blNLbCL1oTFjoT1hpv?s=cl&p=a&ilr=1&amv=3" target="_blank" class="whatsapp-link">
+                    <i class="fab fa-whatsapp"></i> Join Grup PMR Wira
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kontak Page -->
+    <div class="page" id="kontak">
+        <div class="page-header">
+            <button class="back-btn" onclick="navigateTo('home')"><i class="fas fa-arrow-left"></i></button>
+            <h2>Kontak Kami</h2>
+        </div>
+        <div class="content">
+            <div class="card">
+                <h3>Hubungi Kami</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Alamat:</strong> Jl. Raya Cigadog Km 2, Sagaranten, Kecamatan Sagaranten, Kabupaten Sukabumi, Jawa Barat.</p>
+                <p><i class="fas fa-phone"></i> <strong>No. HP Ketua:</strong> +62 838-0814-6592 (Riyan Maulana)</p>
+                <p><i class="fas fa-phone"></i> <strong>No. HP Pembina:</strong> +62 857-5959-5733 (Rian Najwa)</p>
+            </div>
+            <div class="card">
+                <h3>Media Sosial</h3>
+                <div class="social-links">
+<a href="https://www.instagram.com/pmrwirasmknegeri1sagaranten?igsh=MXgwdnBwb3l3Z2VnOA==" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i> Instagram: pmrwirasmknegeri1sagaranten
+                    </a>
+                    <a href="https://www.tiktok.com/@pmrwirasmkn1sagaranten?_r=1&_t=ZS-97soMLG61I2" target="_blank" class="social-link">
+                        <i class="fab fa-tiktok"></i> TikTok: pmrwirasmkn1sagaranten
+                    </a>
+                    <a href="https://www.tiktok.com/@pmrwirasmkn1sagarantenn?_r=1&_t=ZS-97soR1relyU" target="_blank" class="social-link">
+                        <i class="fab fa-tiktok"></i> TikTok: PMR Wira
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Website ini dibuat pada tanggal 10 Juli 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
